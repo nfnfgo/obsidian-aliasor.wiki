@@ -16,3 +16,4 @@ Then if you need to execute a command by its alias, you just need to:
 
 - Read [Add Alias](Add-Alias) to learn about how to add new aliases to this plugin.
 - Read [Trigger Command By Alias](Trigger-Command-By-Alias) to learn about how to quickly trigger command using this plugin.
+- Read [Plugin Setting](Settings) to learn about settings page and other features of this plugin. 
