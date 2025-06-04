@@ -22,4 +22,4 @@ Then if you need to execute a command by its alias, you just need to:
 2. Enter the alias
 3. Execute that command!
 
-> If you are using aliases more frequently then Command Palette itself, you could consider set `Control + P` as the hotkey of *"Aliasor:Execute command by alias"*
+> If you are using aliases more frequently then Command Palette itself, you could consider setting `Control + P` as the hotkey of *"Aliasor:Execute command by alias"*
