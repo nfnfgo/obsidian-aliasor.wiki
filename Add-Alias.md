@@ -29,3 +29,8 @@ The last step is to enter a new alias for this command, which you will use it la
 Note if the input turns to red, it means the current alias you input is invalid, and you need to figure out a new alias for this command:
 ![Invalid Alias](https://github.com/user-attachments/assets/2f568a31-49f3-477f-98c8-ba5e1333819e)
 
+# Notes
+
+You could add several aliases for one command, but aliases itself must be unique in a single vault.
+
+For example, you could set both `tog`, `toggle` and `togglepin` as the alias of command "Toggle Pin", however, in this case you can't reuse `toggle` as alias of some other commands like "Toggle Reader Mode"
