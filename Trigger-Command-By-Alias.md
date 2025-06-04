@@ -1,8 +1,8 @@
 # Execute Command By Alias
 
-After adding an alias, you will be able to trigger the command use its alias using `Aliasor:Execute command by alias` command.
+After adding an alias, you will be able to trigger the command use its alias using *Aliasor:Execute command by alias* command.
 
-First, open the Command Palette, find `Aliasor:Execute command by alias`
+First, open the Command Palette, find *Aliasor:Execute command by alias*
 
 ![Execute by alias](https://github.com/user-attachments/assets/7bff7f40-6b0a-48f6-85c0-a0e39c33427b)
 
@@ -21,3 +21,5 @@ Then if you need to execute a command by its alias, you just need to:
 1. Press the hotkey you set
 2. Enter the alias
 3. Execute that command!
+
+> If you are using aliases more frequently then Command Palette itself, you could consider set `Control + P` as the hotkey of *"Aliasor:Execute command by alias"*
