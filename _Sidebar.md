@@ -1,7 +1,7 @@
 # Docs
 
 - [Add Alias](Add-Alias)
-- Read [Trigger Command By Alias](Trigger-Command-By-Alias)
+- [Trigger Command](Trigger-Command-By-Alias)
 
 # About
 
