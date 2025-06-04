@@ -2,6 +2,7 @@
 
 - [Add Alias](Add-Alias)
 - [Trigger Command](Trigger-Command-By-Alias)
+- [Plugin Settings](Settings)
 
 # About
 
