@@ -1,5 +1,7 @@
 Welcome to **Aliasor**! This is plugin to help you add aliases to [Obsidian](https://obsidian.md/) commands!
 
+https://github.com/user-attachments/assets/a190cf67-78c8-4085-b937-b9ab41a865ba
+
 # Recommended Workflow
 
 It's **highly recommended to add a hotkey for "Aliasor:Execute command by alias"**, for example you could add `Control + Shift + P` as the hotkey.
