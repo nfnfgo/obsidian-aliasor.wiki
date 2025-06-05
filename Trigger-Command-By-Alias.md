@@ -1,4 +1,4 @@
-# Execute Command By Alias
+# Execute Command
 
 After adding an alias, you will be able to trigger the command use its alias using *Aliasor:Execute command by alias* command.
 
@@ -14,7 +14,7 @@ Finally, press `Enter` to execute that command.
 
 # Recommended Workflow
 
-It's **highly recommended to add a hotkey for "Aliasor:Execute command by alias"**, for example you could add `Control + Shift + P` as the hotkey.
+It's **highly recommended to add a hotkey for "Aliasor: Execute command by alias"**, for example you could add `Control + Shift + P` as the hotkey.
 
 Then if you need to execute a command by its alias, you just need to:
 
@@ -27,3 +27,14 @@ Then if you need to execute a command by its alias, you just need to:
 The experience looks like the video below:
 
 https://github.com/user-attachments/assets/129f6fcb-1395-4319-823d-c8e55c77ac5f
+
+# Show Only Callable Commands
+
+![Only show callable](https://github.com/user-attachments/assets/31dc6c5e-3aac-49b1-899c-cfc7ba511560)
+
+By enabling option shown above, Aliasor will now check and only show an alias and its corresponding command when you selecting aliases using *"Aliasor: Execute command by alias"*
+
+More specifically, commands will be hidden if:
+
+- It's not available in this vault *(probability because that command is from a plugin that you haven't install or enable in this vault)*
+- The command itself return `false` in this checking callback function. Read [Obsidian Documentations](https://docs.obsidian.md/Reference/TypeScript+API/Command) to learn more. *(E.g. Insert table will be hidden when there is no active markdown file view in current workspace)*
