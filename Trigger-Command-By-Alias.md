@@ -23,3 +23,7 @@ Then if you need to execute a command by its alias, you just need to:
 3. Execute that command!
 
 > If you are using aliases more frequently then Command Palette itself, you could consider setting `Control + P` as the hotkey of *"Aliasor:Execute command by alias"*
+
+The experience looks like the video below:
+
+https://github.com/user-attachments/assets/129f6fcb-1395-4319-823d-c8e55c77ac5f
