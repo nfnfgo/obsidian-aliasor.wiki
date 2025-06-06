@@ -1,6 +1,7 @@
-# 1.1.0 (Not released)
+# 1.1.0
 
 - Add "Only Show Callable Commands"
+- Add Internationalization support for English, Chinese, Japanese and Korean.
 
 # 1.0.2
 
